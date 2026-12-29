@@ -1,0 +1,6 @@
+{
+ "protein-sequence": {
+  "verdict": "oracle_fails",
+  "note": "Confirmed on four fresh runs (two audits). solve.sh finishes, but tests/ref_eval.py reports that clean_train.fasta is missing 1 expected sequence, so the reference scores 0. No network errors in either log."
+ }
+}

@@ -1,0 +1,120 @@
+{
+  "title": "SETA env (CAMEL-AI)",
+  "tasks": 1376,
+  "ran": 76,
+  "conclusive": 68,
+  "clean": 67,
+  "flagged": 1,
+  "verdicts": {
+    "not_run": 1300,
+    "clean": 67,
+    "inconclusive": 8,
+    "accepts_wrong_values": 1
+  },
+  "static": [
+    {
+      "id": "S013",
+      "severity": "info",
+      "title": "Verifier downloads things at grading time",
+      "tasks": 1357
+    },
+    {
+      "id": "S010",
+      "severity": "info",
+      "title": "Base image not pinned",
+      "tasks": 73
+    },
+    {
+      "id": "S009",
+      "severity": "warn",
+      "title": "Verifier expects outputs the instruction never names",
+      "tasks": 61
+    },
+    {
+      "id": "S016",
+      "severity": "info",
+      "title": "Multi-container task",
+      "tasks": 5
+    },
+    {
+      "id": "S008",
+      "severity": "warn",
+      "title": "Python tests contain no assertions",
+      "tasks": 1
+    },
+    {
+      "id": "S008",
+      "severity": "warn",
+      "title": "Tests only check that files exist",
+      "tasks": 1
+    }
+  ],
+  "noop_tests_passing": [
+    [
+      "117",
+      2,
+      3
+    ],
+    [
+      "1374",
+      1,
+      3
+    ],
+    [
+      "169",
+      1,
+      2
+    ],
+    [
+      "2",
+      2,
+      3
+    ],
+    [
+      "290",
+      2,
+      3
+    ],
+    [
+      "331",
+      1,
+      3
+    ],
+    [
+      "36",
+      1,
+      3
+    ],
+    [
+      "47",
+      1,
+      3
+    ],
+    [
+      "756",
+      1,
+      3
+    ],
+    [
+      "769",
+      1,
+      3
+    ],
+    [
+      "77",
+      1,
+      3
+    ],
+    [
+      "806",
+      1,
+      4
+    ],
+    [
+      "843",
+      1,
+      4
+    ]
+  ],
+  "near_duplicates": []
+}

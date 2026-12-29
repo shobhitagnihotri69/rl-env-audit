@@ -1,0 +1,6 @@
+{
+ "browserify__browserify.1a672802.forEach_callback_115.01823d83": {
+  "verdict": "verifier_crash",
+  "note": "Confirmed on two audits. test.sh restores the test suite from an embedded tarball; extraction fails on a recursive test/symlink_dedupe/.../dir/dir path ('File name too long', 'Unexpected EOF in archive'), so no reward file is ever written, for the reference or any agent."
+ }
+}

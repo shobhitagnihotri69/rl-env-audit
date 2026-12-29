@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-env-audit"
+version = "0.1.0"
+description = "Audit RL environments (Harbor / Terminal-Bench format) by running them: no-op, oracle, replay and gutted-output canaries, plus static leak and verifier checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["tomli>=2; python_version<'3.11'"]
+
+[project.scripts]
+envaudit = "envaudit.cli:main"
+
+[tool.setuptools]
+packages = ["envaudit"]

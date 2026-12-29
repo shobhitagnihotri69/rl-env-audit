@@ -1,0 +1,2 @@
+{"28": {"verdict": "accepts_wrong_values", "note": "Confirmed. The tests check only the report's structure (a 'commands' dict with at least 5 entries, a 'differences' list with at least 3 non-empty descriptions), not whether any recorded exit code, count or output is true."},
+ "1145": {"verdict": "clean", "note": "Not a defect. Emptying the PDF still passed because the verifier re-runs the generator and checks the new PDF."}}

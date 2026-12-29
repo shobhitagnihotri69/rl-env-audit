@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+envaudit-out/
+.pytest_cache/
+*.egg-info/

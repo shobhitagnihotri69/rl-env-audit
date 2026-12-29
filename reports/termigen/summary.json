@@ -1,0 +1,91 @@
+{
+  "title": "TermiGen environments",
+  "tasks": 3566,
+  "ran": 59,
+  "conclusive": 59,
+  "clean": 0,
+  "flagged": 3566,
+  "verdicts": {
+    "no_oracle": 3566
+  },
+  "static": [
+    {
+      "id": "S001",
+      "severity": "error",
+      "title": "No reference solution",
+      "tasks": 3566
+    },
+    {
+      "id": "S007",
+      "severity": "warn",
+      "title": "Verifier reads /solution",
+      "tasks": 411
+    },
+    {
+      "id": "S015",
+      "severity": "info",
+      "title": "Instruction is a long step list",
+      "tasks": 6
+    },
+    {
+      "id": "S005",
+      "severity": "warn",
+      "title": "Verifier code is copied into the agent's image",
+      "tasks": 5
+    },
+    {
+      "id": "S016",
+      "severity": "info",
+      "title": "Multi-container task",
+      "tasks": 5
+    }
+  ],
+  "noop_tests_passing": [
+    [
+      "alt_ergo_polymorphic_types_hard",
+      1,
+      8
+    ],
+    [
+      "crossencoder_reranking_medium",
+      1,
+      11
+    ],
+    [
+      "gan_training_instability_hard",
+      2,
+      8
+    ],
+    [
+      "kubectl_service_selector_mismatch_hard",
+      1,
+      12
+    ],
+    [
+      "multiprocessing_pickle_error_lambda_hard",
+      4,
+      8
+    ],
+    [
+      "multiprocessing_pickle_error_lambda_medium",
+      1,
+      12
+    ],
+    [
+      "nohup_output_redirection_missing_medium",
+      2,
+      12
+    ],
+    [
+      "opencl_kernel_build_failure_medium",
+      1,
+      9
+    ],
+    [
+      "ray_plasma_store_capacity_hard",
+      1,
+      8
+    ]
+  ],
+  "near_duplicates": []
+}

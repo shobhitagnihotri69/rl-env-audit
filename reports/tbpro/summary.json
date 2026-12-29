@@ -1,0 +1,123 @@
+{
+  "title": "Terminal-Bench Pro (Alibaba)",
+  "tasks": 200,
+  "ran": 28,
+  "conclusive": 27,
+  "clean": 26,
+  "flagged": 1,
+  "verdicts": {
+    "not_run": 172,
+    "clean": 26,
+    "accepts_wrong_values": 1,
+    "inconclusive": 1
+  },
+  "static": [
+    {
+      "id": "S013",
+      "severity": "info",
+      "title": "Verifier downloads things at grading time",
+      "tasks": 198
+    },
+    {
+      "id": "S009",
+      "severity": "warn",
+      "title": "Verifier expects outputs the instruction never names",
+      "tasks": 15
+    },
+    {
+      "id": "S015",
+      "severity": "info",
+      "title": "Instruction is a long step list",
+      "tasks": 10
+    },
+    {
+      "id": "S005",
+      "severity": "warn",
+      "title": "Verifier code is copied into the agent's image",
+      "tasks": 1
+    }
+  ],
+  "noop_tests_passing": [
+    [
+      "build-qemu-arm-user-emulator",
+      3,
+      12
+    ],
+    [
+      "detect-and-mitigate-ssti",
+      1,
+      14
+    ],
+    [
+      "diagnose-and-repair-broken-pip-installation",
+      7,
+      37
+    ],
+    [
+      "fix-docker-python-dependency-conflicts",
+      42,
+      52
+    ],
+    [
+      "fix-game-server-turn-race-condition",
+      13,
+      15
+    ],
+    [
+      "fix-neural-net-weight-init",
+      21,
+      24
+    ],
+    [
+      "fix-web-app-security-vulnerability",
+      24,
+      41
+    ],
+    [
+      "implement-nonogram-solver",
+      1,
+      12
+    ],
+    [
+      "improve-code-similarity-feature-extraction",
+      7,
+      13
+    ],
+    [
+      "merge-git-bundles-and-implement-transform",
+      1,
+      65
+    ],
+    [
+      "parse-bitcoin-tx-to-json",
+      2,
+      15
+    ],
+    [
+      "polyglot-text-stats-script",
+      1,
+      16
+    ],
+    [
+      "reproducible-latex-pdf-build-script",
+      2,
+      19
+    ],
+    [
+      "reverse-engineer-physics-simulator",
+      1,
+      14
+    ],
+    [
+      "setup-ubuntu-vm-ssh-key-auth",
+      4,
+      12
+    ],
+    [
+      "stabilize-neural-network-training",
+      11,
+      13
+    ]
+  ],
+  "near_duplicates": []
+}

@@ -1,0 +1,9 @@
+[task]
+name = "fixture/free_reward"
+[agent]
+timeout_sec = 60
+[verifier]
+timeout_sec = 60
+[environment]
+cpus = 1
+memory_mb = 512

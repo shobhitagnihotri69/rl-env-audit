@@ -1,0 +1,1 @@
+{"merge-git-bundles-and-implement-transform": {"verdict": "accepts_wrong_values", "note": "Confirmed on two runs. The instruction asks for README.md and config/settings.json to be merged; the tests only check that settings.json is a JSON object and that README.md exists, so wrong merged values still pass all 65 tests."}}

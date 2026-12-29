@@ -1,0 +1,85 @@
+{
+  "title": "OpenThoughts-TBLite",
+  "tasks": 100,
+  "ran": 18,
+  "conclusive": 16,
+  "clean": 15,
+  "flagged": 1,
+  "verdicts": {
+    "clean": 15,
+    "not_run": 82,
+    "inconclusive": 2,
+    "oracle_fails": 1
+  },
+  "static": [
+    {
+      "id": "S013",
+      "severity": "info",
+      "title": "Verifier downloads things at grading time",
+      "tasks": 56
+    },
+    {
+      "id": "S015",
+      "severity": "info",
+      "title": "Instruction is a long step list",
+      "tasks": 7
+    },
+    {
+      "id": "S008",
+      "severity": "warn",
+      "title": "Python tests contain no assertions",
+      "tasks": 2
+    },
+    {
+      "id": "S005",
+      "severity": "warn",
+      "title": "Verifier code is copied into the agent's image",
+      "tasks": 1
+    },
+    {
+      "id": "S009",
+      "severity": "warn",
+      "title": "Verifier expects outputs the instruction never names",
+      "tasks": 1
+    }
+  ],
+  "noop_tests_passing": [
+    [
+      "chained-forensic-extraction_20260101_011957",
+      2,
+      38
+    ],
+    [
+      "fix_async_worker_queue",
+      6,
+      11
+    ],
+    [
+      "maven-slf4j-conflict",
+      2,
+      10
+    ],
+    [
+      "neutron-submission",
+      1,
+      71
+    ],
+    [
+      "service-deployment-wave-planner",
+      2,
+      35
+    ]
+  ],
+  "near_duplicates": [
+    [
+      "pandas-numpy-data-analysis",
+      "word-derangement-mapping",
+      0.9685534591194969
+    ],
+    [
+      "publisher-market-analysis",
+      "publisher-market-analysis-v2",
+      0.9243902439024391
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "break-filter-js-from-html": {
+  "verdict": "clean",
+  "note": "Not a defect. out.html is an XSS payload and the verifier checks, in a real browser, that it still fires an alert after filtering. Changing its digits does not stop it working, so passing is correct. (The verifier copy at /app/test_outputs.py is intended: the instruction tells the agent to run it.)"
+ },
+ "openssl-selfsigned-cert": {
+  "verdict": "accepts_wrong_values",
+  "note": "Confirmed, minor. The instruction asks verification.txt to hold the subject, validity dates and SHA-256 fingerprint; the tests only look for the Common Name and Organization strings, so wrong dates and a wrong fingerprint still pass."
+ },
+ "modernize-scientific-stack": {
+  "verdict": "clean",
+  "note": "Not a defect. The changed file is requirements.txt, which the task only needs to exist; the analysis script itself is checked by output."
+ },
+ "build-cython-ext": {
+  "verdict": "oracle_fails",
+  "note": "Confirmed on four fresh runs (two audits). 10 of 11 tests pass; test_pyknotid_repository_tests, which runs the pyknotid repo's own test suite, fails. solve.sh pins cython and setuptools but runs `pip install -e .`, so the other dependencies float; that is the likely cause. A result like this can change with the day it runs."
+ }
+}

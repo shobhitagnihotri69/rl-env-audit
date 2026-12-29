@@ -1,0 +1,23 @@
+{
+  "title": "VmaxAI tasks",
+  "tasks": 1241,
+  "ran": 59,
+  "conclusive": 59,
+  "clean": 58,
+  "flagged": 1,
+  "verdicts": {
+    "not_run": 1182,
+    "verifier_crash": 1,
+    "clean": 58
+  },
+  "static": [
+    {
+      "id": "S010",
+      "severity": "info",
+      "title": "Base image not pinned",
+      "tasks": 1241
+    }
+  ],
+  "noop_tests_passing": [],
+  "near_duplicates": []
+}

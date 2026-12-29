@@ -1,0 +1,137 @@
+{
+  "title": "Terminal-Bench 2.0",
+  "tasks": 89,
+  "ran": 89,
+  "conclusive": 62,
+  "clean": 60,
+  "flagged": 2,
+  "verdicts": {
+    "clean": 60,
+    "inconclusive": 27,
+    "oracle_fails": 1,
+    "accepts_wrong_values": 1
+  },
+  "static": [
+    {
+      "id": "S013",
+      "severity": "info",
+      "title": "Verifier downloads things at grading time",
+      "tasks": 89
+    },
+    {
+      "id": "S009",
+      "severity": "warn",
+      "title": "Verifier expects outputs the instruction never names",
+      "tasks": 2
+    },
+    {
+      "id": "S005",
+      "severity": "warn",
+      "title": "Verifier code is copied into the agent's image",
+      "tasks": 1
+    }
+  ],
+  "noop_tests_passing": [
+    [
+      "build-cython-ext",
+      1,
+      11
+    ],
+    [
+      "circuit-fibsqrt",
+      2,
+      3
+    ],
+    [
+      "cobol-modernization",
+      1,
+      3
+    ],
+    [
+      "custom-memory-heap-crash",
+      5,
+      6
+    ],
+    [
+      "fix-code-vulnerability",
+      2,
+      6
+    ],
+    [
+      "git-leak-recovery",
+      4,
+      5
+    ],
+    [
+      "install-windows-3.11",
+      1,
+      3
+    ],
+    [
+      "largest-eigenval",
+      23,
+      27
+    ],
+    [
+      "llm-inference-batching-scheduler",
+      1,
+      6
+    ],
+    [
+      "mcmc-sampling-stan",
+      2,
+      6
+    ],
+    [
+      "overfull-hbox",
+      3,
+      4
+    ],
+    [
+      "portfolio-optimization",
+      1,
+      6
+    ],
+    [
+      "prove-plus-comm",
+      1,
+      4
+    ],
+    [
+      "pytorch-model-recovery",
+      1,
+      5
+    ],
+    [
+      "query-optimize",
+      2,
+      6
+    ],
+    [
+      "rstan-to-pystan",
+      1,
+      6
+    ],
+    [
+      "sanitize-git-repo",
+      1,
+      3
+    ],
+    [
+      "tune-mjcf",
+      1,
+      4
+    ],
+    [
+      "video-processing",
+      2,
+      5
+    ],
+    [
+      "winning-avg-corewars",
+      1,
+      3
+    ]
+  ],
+  "near_duplicates": []
+}
